@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1762539382768,
+      "tag": "0000_pink_screwball",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1762539448592,
+      "tag": "0001_bent_solo",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1762539654328,
+      "tag": "0002_spotty_micromax",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1762663597290,
+      "tag": "0003_vengeful_cassandra_nova",
+      "breakpoints": true
+    }
+  ]
+}
